@@ -9,6 +9,7 @@ Please ADD ALL Changes to the UNRELASED SECTION and not a specific release
 ### Security
 ### Added
 ### Fixed
+- Remove unused root composite action .github/actions/action.yml (zizmor findings) (#470)
 ### Changed
 - Replaced the themes/compose Hugo theme with an in-repo responsive one; restored category/tag pages.
 ### Deprecated
